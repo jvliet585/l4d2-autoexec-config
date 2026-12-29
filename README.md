@@ -12,7 +12,8 @@ Configurador visual de escritorio en Python (Tkinter) para generar, previsualiza
 
 ## Descarga
 Puedes descargar el ejecutable compilado para Windows desde el tag `v1.0.0`:
-- [L4D2_Autoexec_Config.exe (v1.0.0)](https://github.com/jvliet585/l4d2-autoexec-config/releases/tag/v1.0.0)
+- **Descarga directa:** [L4D2_Autoexec_Config.exe (v1.0.0)](https://github.com/jvliet585/l4d2-autoexec-config/raw/v1.0.0/dist/L4D2_Autoexec_Config.exe)
+- **Página del Release:** [v1.0.0](https://github.com/jvliet585/l4d2-autoexec-config/releases/tag/v1.0.0)
 
 ## Estructura del proyecto
 - `main.py`: interfaz gráfica y lógica principal de la aplicación.
